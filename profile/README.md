@@ -10,4 +10,4 @@ i took too much MRTR. [Watch](https://reality-tunnel.github.io/wait-for-me/) a [
 Gives psycho script's `try` blocks one more chance: on the first throw, it rewinds to before the `try` and runs it back.
 
 **[no-mistakes](https://github.com/reality-tunnel/no-mistakes)**<br>
-you remembered to type "no mistakes," right? Erases every `catch` in a psycho script, so any error ends the run.
+you remembered to type "no mistakes," right? Erases every `catch` in a psycho script.
